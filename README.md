@@ -2,7 +2,9 @@
 ### Portfolio Project 02 | Data Analytics Portfolio
 
 **Turning synthetic retail transactions into business insights using PostgreSQL.**
+## Power BI Dashboard
 
+![Power BI Dashboard](dashboard.png)
 ## Project overview
 This project demonstrates an end-to-end SQL analytics workflow: relational database design, synthetic data generation, data-quality validation, business KPI analysis, advanced SQL, and a reusable analytical view.
 
